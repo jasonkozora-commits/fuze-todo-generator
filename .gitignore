@@ -1,0 +1,27 @@
+# Credentials — never commit
+.env
+
+# Generated outputs (rebuilt each run)
+todo_output.html
+downloads/
+
+# Browser automation artifacts
+session/
+browser_profile/
+debug/
+
+# Temporary scraping / investigation files
+dashboard_rendered*.html
+dashboard_page.html
+dashboard_screenshot.png
+scraped_*.json
+discovery_*.txt
+test_fetch.py
+find_dashboard_api.py
+scan_page.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/

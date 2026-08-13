@@ -1,0 +1,13 @@
+# FUZE Dashboard URLs — one per line. Lines starting with # are ignored.
+# Add or remove dashboard URLs here; duplicates are ignored automatically.
+
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=4113097&canvas=large
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=4123097&canvas=large
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=2564076
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=2058079
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=2444082
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=3969096
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=2933
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=2934
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=3172092
+https://fuze.verizon.com/tracker/app/jsp/dashboard/dashboard-details-page-v2.0.jsp?mode=view&dashboard_id=3385094
