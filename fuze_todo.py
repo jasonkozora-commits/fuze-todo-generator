@@ -20,7 +20,7 @@ warnings.filterwarnings("ignore", message="Unverified HTTPS request")
 BASE_DIR        = Path(__file__).parent
 ENV_FILE        = BASE_DIR / ".env"
 TRACKERS_CONFIG = BASE_DIR / "tracker_config.csv"
-OUTPUT_HTML     = BASE_DIR / "todo_output.html"
+OUTPUT_HTML     = BASE_DIR / "index.html"
 TODAY_STR       = datetime.now().strftime("%Y-%m-%d")
 DOWNLOAD_DIR    = BASE_DIR / "downloads" / TODAY_STR
 DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
